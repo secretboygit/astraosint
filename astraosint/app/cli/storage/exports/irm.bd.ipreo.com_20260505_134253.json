@@ -1,0 +1,37 @@
+{
+    "dns": {
+        "A": [
+            "100.49.153.185",
+            "32.196.23.222"
+        ],
+        "AAAA": {
+            "error": "The DNS response does not contain an answer to the question: irm.bd.ipreo.com. IN AAAA"
+        },
+        "MX": {
+            "error": "The DNS response does not contain an answer to the question: irm.bd.ipreo.com. IN MX"
+        },
+        "NS": {
+            "error": "The DNS response does not contain an answer to the question: irm.bd.ipreo.com. IN NS"
+        },
+        "TXT": {
+            "error": "The DNS response does not contain an answer to the question: irm.bd.ipreo.com. IN TXT"
+        }
+    },
+    "whois": {
+        "domain_name": "IPREO.COM",
+        "registrar": "CSC Corporate Domains, Inc.",
+        "creation_date": "2004-09-01 18:42:20+00:00",
+        "expiration_date": "2026-09-01 18:42:20+00:00",
+        "emails": "domainabuse@cscglobal.com",
+        "name_servers": [
+            "A1-28.AKAM.NET",
+            "A10-65.AKAM.NET",
+            "A13-66.AKAM.NET",
+            "A14-67.AKAM.NET",
+            "A6-64.AKAM.NET",
+            "A9-65.AKAM.NET"
+        ],
+        "org": null,
+        "country": null
+    }
+}

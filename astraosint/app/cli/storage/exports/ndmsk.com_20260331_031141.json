@@ -1,0 +1,32 @@
+{
+    "dns": {
+        "A": {
+            "error": "All nameservers failed to answer the query ndmsk.com. IN A: Server Do53:127.0.0.1@53 answered SERVFAIL"
+        },
+        "AAAA": {
+            "error": "All nameservers failed to answer the query ndmsk.com. IN AAAA: Server Do53:127.0.0.1@53 answered SERVFAIL"
+        },
+        "MX": {
+            "error": "All nameservers failed to answer the query ndmsk.com. IN MX: Server Do53:127.0.0.1@53 answered NOTIMP"
+        },
+        "NS": {
+            "error": "All nameservers failed to answer the query ndmsk.com. IN NS: Server Do53:127.0.0.1@53 answered NOTIMP"
+        },
+        "TXT": {
+            "error": "All nameservers failed to answer the query ndmsk.com. IN TXT: Server Do53:127.0.0.1@53 answered NOTIMP"
+        }
+    },
+    "whois": {
+        "domain_name": "NDMSK.COM",
+        "registrar": "HOSTINGER operations, UAB",
+        "creation_date": "2026-01-14 12:55:16",
+        "expiration_date": "2027-01-14 12:55:16",
+        "emails": "abuse-tracker@hostinger.com",
+        "name_servers": [
+            "NK1.ADMIREHOST.COM",
+            "NK2.ADMIREHOST.COM"
+        ],
+        "org": null,
+        "country": null
+    }
+}

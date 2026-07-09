@@ -1,0 +1,32 @@
+{
+    "dns": {
+        "A": [
+            "64.29.17.1"
+        ],
+        "AAAA": {
+            "error": "The DNS response does not contain an answer to the question: www.mackystech.co.in. IN AAAA"
+        },
+        "MX": {
+            "error": "All nameservers failed to answer the query www.mackystech.co.in. IN MX: Server Do53:127.0.0.1@53 answered NOTIMP"
+        },
+        "NS": {
+            "error": "All nameservers failed to answer the query www.mackystech.co.in. IN NS: Server Do53:127.0.0.1@53 answered NOTIMP"
+        },
+        "TXT": {
+            "error": "All nameservers failed to answer the query www.mackystech.co.in. IN TXT: Server Do53:127.0.0.1@53 answered NOTIMP"
+        }
+    },
+    "whois": {
+        "domain_name": "mackystech.co.in",
+        "registrar": "GoDaddy",
+        "creation_date": "2025-09-30 13:42:55.488000",
+        "expiration_date": "2026-09-30 13:42:55.488000",
+        "emails": "reg_admin@godaddy.com",
+        "name_servers": [
+            "ns1.vercel-dns.com",
+            "ns2.vercel-dns.com"
+        ],
+        "org": null,
+        "country": "IN"
+    }
+}

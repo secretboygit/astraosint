@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+httpx
+dnspython
+python-whois
+rich
+typer
+jinja2
+python-dotenv

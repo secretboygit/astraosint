@@ -1,0 +1,32 @@
+{
+    "dns": {
+        "A": [
+            "216.198.79.65"
+        ],
+        "AAAA": {
+            "error": "The DNS response does not contain an answer to the question: app.programinsider.in. IN AAAA"
+        },
+        "MX": {
+            "error": "All nameservers failed to answer the query app.programinsider.in. IN MX: Server Do53:127.0.0.1@53 answered NOTIMP"
+        },
+        "NS": {
+            "error": "All nameservers failed to answer the query app.programinsider.in. IN NS: Server Do53:127.0.0.1@53 answered NOTIMP"
+        },
+        "TXT": {
+            "error": "All nameservers failed to answer the query app.programinsider.in. IN TXT: Server Do53:127.0.0.1@53 answered NOTIMP"
+        }
+    },
+    "whois": {
+        "domain_name": "programinsider.in",
+        "registrar": "GoDaddy",
+        "creation_date": "2022-10-29 16:52:30.076000",
+        "expiration_date": "2027-10-29 16:52:30.076000",
+        "emails": "reg_admin@godaddy.com",
+        "name_servers": [
+            "ns28.domaincontrol.com",
+            "ns27.domaincontrol.com"
+        ],
+        "org": null,
+        "country": "IN"
+    }
+}

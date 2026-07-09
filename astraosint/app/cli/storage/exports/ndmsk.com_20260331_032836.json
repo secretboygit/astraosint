@@ -1,0 +1,34 @@
+{
+    "dns": {
+        "A": {
+            "error": "The resolution lifetime expired after 3.106 seconds: Server Do53:192.168.1.1@53 answered The DNS operation timed out."
+        },
+        "AAAA": {
+            "error": "The DNS response does not contain an answer to the question: ndmsk.com. IN AAAA"
+        },
+        "MX": {
+            "error": "The DNS response does not contain an answer to the question: ndmsk.com. IN MX"
+        },
+        "NS": [
+            "nk2.admirehost.com.",
+            "nk1.admirehost.com."
+        ],
+        "TXT": [
+            "\"v=spf1 +a +mx +ip4:168.119.36.223 ~all\"",
+            "\"google-site-verification=NvQxcw_8fEaPMarZ1EHZAimvIB1QMEdjfSKvrifALuo\""
+        ]
+    },
+    "whois": {
+        "domain_name": "NDMSK.COM",
+        "registrar": "HOSTINGER operations, UAB",
+        "creation_date": "2026-01-14 12:55:16",
+        "expiration_date": "2027-01-14 12:55:16",
+        "emails": "abuse-tracker@hostinger.com",
+        "name_servers": [
+            "NK1.ADMIREHOST.COM",
+            "NK2.ADMIREHOST.COM"
+        ],
+        "org": null,
+        "country": null
+    }
+}

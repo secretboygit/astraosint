@@ -1,0 +1,22 @@
+{
+    "dns": {
+        "A": {
+            "error": "The resolution lifetime expired after 3.106 seconds: Server Do53:127.0.0.1@53 answered The DNS operation timed out."
+        },
+        "AAAA": {
+            "error": "The resolution lifetime expired after 3.106 seconds: Server Do53:127.0.0.1@53 answered The DNS operation timed out."
+        },
+        "MX": {
+            "error": "The resolution lifetime expired after 3.106 seconds: Server Do53:127.0.0.1@53 answered The DNS operation timed out."
+        },
+        "NS": {
+            "error": "The resolution lifetime expired after 3.106 seconds: Server Do53:127.0.0.1@53 answered The DNS operation timed out."
+        },
+        "TXT": {
+            "error": "The resolution lifetime expired after 3.106 seconds: Server Do53:127.0.0.1@53 answered The DNS operation timed out."
+        }
+    },
+    "whois": {
+        "error": "[Errno -3] Temporary failure in name resolution"
+    }
+}

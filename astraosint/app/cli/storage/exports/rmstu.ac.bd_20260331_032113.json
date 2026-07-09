@@ -1,0 +1,29 @@
+{
+    "dns": {
+        "A": [
+            "103.157.135.180"
+        ],
+        "AAAA": {
+            "error": "The DNS response does not contain an answer to the question: rmstu.ac.bd. IN AAAA"
+        },
+        "MX": {
+            "error": "All nameservers failed to answer the query rmstu.ac.bd. IN MX: Server Do53:127.0.0.1@53 answered NOTIMP"
+        },
+        "NS": {
+            "error": "All nameservers failed to answer the query rmstu.ac.bd. IN NS: Server Do53:127.0.0.1@53 answered NOTIMP"
+        },
+        "TXT": {
+            "error": "All nameservers failed to answer the query rmstu.ac.bd. IN TXT: Server Do53:127.0.0.1@53 answered NOTIMP"
+        }
+    },
+    "whois": {
+        "domain_name": null,
+        "registrar": null,
+        "creation_date": null,
+        "expiration_date": null,
+        "emails": null,
+        "name_servers": null,
+        "org": null,
+        "country": null
+    }
+}
